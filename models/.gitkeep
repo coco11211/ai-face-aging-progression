@@ -1,0 +1,12 @@
+# Models Directory
+
+This directory is reserved for AI model files.
+
+For production deployment, place your trained face aging models here:
+- SAM (Style-based Age Manipulation)
+- Age-cGAN models
+- ONNX format models
+- PyTorch or TensorFlow models
+
+The current implementation uses algorithmic aging effects.
+Replace with deep learning models for better results.

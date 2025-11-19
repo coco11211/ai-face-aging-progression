@@ -1,0 +1,9 @@
+# Resources Directory
+
+This directory contains application resources for Windows packaging:
+
+- icon.ico - Application icon (256x256 recommended)
+- logo.png - Application logo
+- installer-icon.ico - Installer icon
+
+For production, replace these with your custom branding assets.
